@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jobs Analysis | Job Market Analytics</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<aside class="sidebar">
+
+<h2>📊 Job Market Analytics</h2>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="jobs.html">Jobs</a></li>
+<li><a href="companies.html">Companies</a></li>
+<li><a href="insights.html">Insights</a></li>
+<li><a href="about.html">About</a></li>
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<h1>Job Listings Analysis</h1>
+
+<div class="filter-section">
+
+<input
+type="text"
+id="jobSearch"
+placeholder="Search Job Title">
+
+<select>
+<option>All Locations</option>
+<option>Chennai</option>
+<option>Bangalore</option>
+<option>Hyderabad</option>
+<option>Pune</option>
+</select>
+
+<select>
+<option>All Skills</option>
+<option>Python</option>
+<option>SQL</option>
+<option>Power BI</option>
+<option>Excel</option>
+</select>
+
+</div>
+
+<div class="table-card">
+
+<table>
+
+<thead>
+
+<tr>
+<th>Job Title</th>
+<th>Company</th>
+<th>Location</th>
+<th>Salary</th>
+<th>Skill</th>
+</tr>
+
+</thead>
+
+<tbody id="jobTable">
+
+<tr>
+<td>Data Analyst</td>
+<td>TCS</td>
+<td>Chennai</td>
+<td>₹6 LPA</td>
+<td>SQL</td>
+</tr>
+
+<tr>
+<td>Data Scientist</td>
+<td>Infosys</td>
+<td>Bangalore</td>
+<td>₹12 LPA</td>
+<td>Python</td>
+</tr>
+
+<tr>
+<td>BI Analyst</td>
+<td>Wipro</td>
+<td>Hyderabad</td>
+<td>₹8 LPA</td>
+<td>Power BI</td>
+</tr>
+
+<tr>
+<td>Data Engineer</td>
+<td>Accenture</td>
+<td>Pune</td>
+<td>₹10 LPA</td>
+<td>Python</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

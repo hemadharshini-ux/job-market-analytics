@@ -1,0 +1,21 @@
+Job Title,Company,Location,Salary (LPA),Skill,Experience
+Data Analyst,TCS,Chennai,6,SQL,1
+Data Analyst,Infosys,Bangalore,7,Python,2
+Business Analyst,Wipro,Hyderabad,8,Excel,3
+Data Engineer,Accenture,Pune,10,Python,3
+Data Scientist,Cognizant,Chennai,12,Machine Learning,4
+BI Analyst,HCL,Bangalore,8,Power BI,2
+Data Analyst,Capgemini,Pune,7,SQL,2
+Data Engineer,IBM,Hyderabad,11,Python,4
+Data Scientist,Deloitte,Bangalore,14,Machine Learning,5
+BI Developer,TCS,Chennai,8,Power BI,3
+Data Analyst,Wipro,Pune,6,Excel,1
+Business Analyst,Infosys,Hyderabad,9,SQL,3
+Data Engineer,HCL,Chennai,10,Python,4
+Data Scientist,Accenture,Bangalore,13,Machine Learning,5
+BI Analyst,IBM,Pune,8,Tableau,2
+Data Analyst,Cognizant,Chennai,7,SQL,2
+Data Engineer,TCS,Bangalore,11,Python,4
+Business Analyst,Deloitte,Hyderabad,9,Excel,3
+Data Scientist,HCL,Pune,15,Machine Learning,6
+BI Developer,Infosys,Chennai,8,Power BI,2

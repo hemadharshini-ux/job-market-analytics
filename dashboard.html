@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | Job Market Analytics</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<aside class="sidebar">
+
+<h2>📊 Job Market Analytics</h2>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="jobs.html">Jobs</a></li>
+<li><a href="companies.html">Companies</a></li>
+<li><a href="insights.html">Insights</a></li>
+<li><a href="about.html">About</a></li>
+
+</ul>
+
+<button id="darkModeBtn">
+🌙 Dark Mode
+</button>
+
+</aside>
+
+<main class="main-content">
+
+<div class="topbar">
+
+<h1>Dashboard Overview</h1>
+
+<input
+type="text"
+placeholder="Search..."
+class="search-box">
+
+</div>
+
+<section class="kpi-grid">
+
+<div class="kpi-card">
+<h2>15,420</h2>
+<p>Total Jobs</p>
+</div>
+
+<div class="kpi-card">
+<h2>Python</h2>
+<p>Top Skill</p>
+</div>
+
+<div class="kpi-card">
+<h2>₹8.5 LPA</h2>
+<p>Average Salary</p>
+</div>
+
+<div class="kpi-card">
+<h2>Bangalore</h2>
+<p>Top Hiring City</p>
+</div>
+
+</section>
+
+<section class="charts-grid">
+
+<div class="chart-card">
+
+<h3>Skill Demand Analysis</h3>
+
+<canvas id="skillsChart"></canvas>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Salary Analysis</h3>
+
+<canvas id="salaryChart"></canvas>
+
+</div>
+
+</section>
+
+<section class="table-card">
+
+<h3>Top Hiring Companies</h3>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Company</th>
+<th>Openings</th>
+<th>Location</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>TCS</td>
+<td>1200</td>
+<td>Chennai</td>
+</tr>
+
+<tr>
+<td>Infosys</td>
+<td>980</td>
+<td>Bangalore</td>
+</tr>
+
+<tr>
+<td>Accenture</td>
+<td>760</td>
+<td>Pune</td>
+</tr>
+
+<tr>
+<td>Wipro</td>
+<td>650</td>
+<td>Hyderabad</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
